@@ -1,16 +1,25 @@
-## Hi there 👋
+# dev-mar-co
 
-<!--
-**dev-mar-co/dev-mar-co** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineer | Technology & Innovation**
 
-Here are some ideas to get you started:
+Computer Engineer with extensive experience in technology, software development, and engineering solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I combine technical expertise, analytical thinking, and creativity to transform complex challenges into practical, scalable, and efficient solutions.
+
+<p align="center"><img src="assets/ocean-wave.gif" width="100%" alt=""></p>
+
+## Core Focus
+
+- Software Development & Engineering
+- Technology & Innovation
+- Solution Architecture
+- Process Optimization
+- Creative Problem Solving
+
+## Professional Mindset
+
+Driven by continuous learning, technical excellence, and the pursuit of meaningful innovation.
+
+---
+
+*Engineering ideas into solutions. Turning challenges into opportunities.*
